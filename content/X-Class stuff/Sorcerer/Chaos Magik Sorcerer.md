@@ -4,7 +4,7 @@ Your innate magic stems from the forces of chaos that underlie the order of crea
 
 #### Level 3: Chaos Magik Surge
 
-When ever you hit a target with a spell you roll a d10 if you roll a **6** it becomes "**wild**" and you must roll a d20 to decide what table you roll from. if you roll a 1 roll on the **[[(1) Wild Disasters]]** table, if you roll a 2-7 you roll on the **[[(2) Wild Minor Inconvenience]]** table, if you roll a 8-13 you roll on the **[[(3) Wild True Neutral]]** table, if you roll a 14-19 you roll on the **[[(4) Wild Minor Convenience]]** table, and if you roll a 20 you roll on the **[[(5) Wild Blessing]]** table.
+When ever you hit a target with a spell you roll a d10 if you roll a **5 or 6** it becomes "**wild**" and you must roll a d20 to decide what table you roll from. if you roll a 1 roll on the **[[(1) Wild Disasters]]** table, if you roll a 2-7 you roll on the **[[(2) Wild Minor Inconvenience]]** table, if you roll a 8-13 you roll on the **[[(3) Wild True Neutral]]** table, if you roll a 14-19 you roll on the **[[(4) Wild Minor Convenience]]** table, and if you roll a 20 you roll on the **[[(5) Wild Blessing]]** table.
 
 If the magical effect is a spell, it is too wild to be affected by your Metamagic.
 
